@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const MAX_CHARS = 280;
 
 const LINE =
-  "I didn't vanish in the rain, I'm a folding umbrella: when things get tough I fold, and the taxi you left me in was very, very tough.";
+  "I'm a folding umbrella: when things get tough I fold, and nothing is tougher than a rainy day after you left me in a taxi.";
 
 const clean = LINE.replace(/\s+/g, " ").trim();
 if (clean.length < 1 || clean.length > MAX_CHARS) {
